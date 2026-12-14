@@ -56,4 +56,4 @@ def check_tickets():
 if __name__ == "__main__":
     check_tickets()
 
-time.sleep(30)
+time.sleep(60)
