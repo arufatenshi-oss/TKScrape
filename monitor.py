@@ -1,3 +1,4 @@
+import time
 import requests
 
 URL = (
@@ -54,3 +55,5 @@ def check_tickets():
 
 if __name__ == "__main__":
     check_tickets()
+
+time.sleep(10_)
