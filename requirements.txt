@@ -1,4 +1,1 @@
-requests
-beautifulsoup4
-langchain-openai
-pydantic
+playwright
