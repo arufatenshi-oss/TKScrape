@@ -2,8 +2,9 @@ import asyncio
 from playwright.sync_api import sync_playwright
 
 TARGET_URLS = [
-    "https://example.com/ticket-link-1",
-    "https://example.com/ticket-link-2",
+    "https://liquicity.com/resale/?p=/resale/a49pr/2ab7ve/2ae8sf",
+    "https://liquicity.com/resale/?p=/resale/a49pr/2ab7ve/2dnsfv",
+    "https://liquicity.com/resale/?p=/resale/a49pr/2ab7ve/2dj889"
 ]
 
 def check_tickets():
