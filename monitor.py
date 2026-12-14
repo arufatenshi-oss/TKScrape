@@ -18,6 +18,7 @@ def check_tickets():
                 # Wait for the network to be mostly idle so JS finishes
                 page.goto(url, wait_until="domcontentloaded", timeout=30000)
                 page.wait_for_timeout(5000)
+                page.screenshot(path="debug.png")
                 print(page.title)
                 print(page.inner_text("body")[:500])
                
