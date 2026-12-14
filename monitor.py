@@ -57,6 +57,7 @@ def check_all_urls():
     for url in TARGET_URLS:
         print(f"\nChecking {url}...")
         try:
+            time.sleep(5)
             page_text = fetch_page_text(url)
             if not page_text:
                 continue
