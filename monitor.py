@@ -28,6 +28,3 @@ def check_tickets():
 
 if __name__ == "__main__":
     check_tickets()
-
-
-https://shop.celebratix.io/proxy/api/v2/consumers/Resale/tickets/2ae8sf^
