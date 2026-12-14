@@ -12,7 +12,7 @@ from langchain_core.prompts import ChatPromptTemplate
 TARGET_URLS = [
     "https://liquicity.com/resale/?p=/resale/a49pr/2ab7ve/2ae8sf",
     "https://liquicity.com/resale/?p=/resale/a49pr/2ab7ve/2dnsfv",
-    "https://liquicity.com/resale/?p=/resale/a49pr/2ab7ve/2dj889",
+    "https://liquicity.com/resale/?p=/resale/a49pr/2ab7ve/2dj889"
 ]
 
 class TicketStatus(BaseModel):
